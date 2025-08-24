@@ -1,4 +1,5 @@
-## Hi there 👋
+## Hi there 👋 Ore wa Monkey D Luffy....
+![WhatsApp Image 2025-08-25 at 01 20 24_d6cf9314](https://github.com/user-attachments/assets/0711bfdc-4c58-4f49-aadf-054546f72aad)
 
 <!--
 **Sukuna0007Abhi/Sukuna0007Abhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
